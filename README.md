@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Muhammed Rishal 👋
 
-<!--
-**MuhammedRishalmp/MuhammedRishalmp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity trainee at Offenso Hackers Academy, focused on VAPT, web application security and SIEM monitoring.
 
-Here are some ideas to get you started:
+## What I work on
+- Vulnerability assessment and penetration testing
+- Detecting web attacks (SQLi, XSS, file inclusion) in a Wazuh SIEM lab
+- Network traffic analysis and memory forensics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Nmap · Wireshark · Burp Suite · Metasploit · Wazuh · Kali Linux · SQLmap · Splunk · Volatility
+
+## Project
+**Smart Waste Management System (IoT)** – automated plastic bottle disposal with IR sensors and a reward points system.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/muhammed-rishal-55a328406) · muhdrishalmp@gmail.com
